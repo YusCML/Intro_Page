@@ -1,19 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creative Lab - Team Portfolio</title>
   <link rel="stylesheet" href="styles.css">
-  <title>Intro Page</title>
 </head>
-
 <body>
-  <div class="row">
-    <div class="column">Pic 1 (redirect to Cris Almodiente more details)</div>
-    <div class="column">Pic 2 (redirect to Marco Daniel Castill more details)</div>
-    <div class="column">Pic 3 (redirect to Bryan Del Rosario more details)</div>
-  </div>
-</body>
 
+  <header class="navbar">
+    <div class="nav-container">
+      <span class="logo">CREATIVE.</span>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#team">Our Team</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <span class="badge">Next.js & Tailwind Inspired Template</span>
+    <h1>We build sleek digital <br><span class="gradient-text">experiences that matter.</span></h1>
+    <p>A minimalist developer workspace showcasing engineering talent, clean aesthetics, and interactive features.</p>
+    <a href="#team" class="cta-btn">Explore Team Profiles</a>
+  </section>
+
+  <main id="team" class="team-section">
+    <div class="section-title">
+      <h2>Featured Profiles</h2>
+      <p>Click on any team card below to focus and explore full background bios.</p>
+    </div>
+
+    <div class="grid" id="team-grid">
+      </div>
+  </main>
+
+  <div id="bio-drawer" class="drawer">
+    <div class="drawer-content">
+      <button class="close-btn" id="close-drawer">&times;</button>
+      <div id="drawer-body">
+        </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Creative Lab. All rights reserved.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
 </html>
